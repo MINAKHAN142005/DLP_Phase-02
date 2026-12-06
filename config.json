@@ -1,0 +1,25 @@
+{
+ "classes": [
+  "neutral",
+  "anger",
+  "happy",
+  "hopeful",
+  "sad",
+  "sarcastic",
+  "contempt",
+  "excited",
+  "surprise",
+  "sympathetic",
+  "disgust",
+  "fear"
+ ],
+ "classifier": "MLP",
+ "encoder": "xlmr",
+ "transcript_version": "corrected",
+ "bin_seconds": 300,
+ "test_macro_f1_mean": 0.14631870244925174,
+ "test_uar_mean": 0.1595231332856076,
+ "xlmr_name": "xlm-roberta-base",
+ "max_length": 256,
+ "pooling": "masked_mean_last_layer"
+}
