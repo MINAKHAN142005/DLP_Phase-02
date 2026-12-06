@@ -1,0 +1,8 @@
+# Never commit project data (instructor dataset, transcripts, labels)
+*.csv
+*.rar
+*.pkl
+data/
+app_test_input/
+__pycache__/
+.venv/
