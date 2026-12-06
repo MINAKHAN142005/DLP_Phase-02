@@ -11,7 +11,7 @@ import streamlit as st
 
 from core import W2VEncoder, fmt_time, load_classifier, predict_proba, trend_table, validate_csv
 
-MODEL_DIR = os.path.join(os.path.dirname(__file__), "model")
+MODEL_DIR = os.path.dirname(os.path.abspath(__file__))
 st.set_page_config(page_title="Podcast Emotion Analyzer", page_icon="🎙️", layout="wide")
 
 
